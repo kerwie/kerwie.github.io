@@ -208,12 +208,12 @@ input[type=range].vr{flex:1 1 auto;min-width:70px;max-width:180px;height:6px;acc
 .bundle .bright{display:flex;align-items:center;gap:20px}
 .bundle .btn{min-width:190px;padding:13px 24px}
 .btn.off{opacity:.45;pointer-events:none}
-.dlgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.dlgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
 .dlcard{position:relative;display:flex;flex-direction:column;border-radius:18px;transition:transform .25s,border-color .25s}
 .dlcard:hover{transform:translateY(-4px);border-color:var(--accent-soft);z-index:4}
-.dltop{position:relative;height:84px;display:grid;place-items:center;border-radius:18px 18px 0 0;overflow:hidden;
+.dltop{position:relative;height:92px;display:grid;place-items:center;border-radius:18px 18px 0 0;overflow:hidden;
   background:radial-gradient(circle at 30% 20%,var(--accent-soft),transparent 60%),radial-gradient(circle at 80% 90%,rgba(82,214,255,.14),transparent 55%),linear-gradient(160deg,#1a2338,#0c111c)}
-.dltop .gic{font-size:40px;line-height:1;display:grid;place-items:center;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+.dltop .gic{font-size:44px;line-height:1;display:grid;place-items:center;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
 .dltop .gic svg{width:54px;height:54px}
 .dltop .gnum{position:absolute;top:8px;left:11px;font-family:var(--head);font-size:12px;letter-spacing:.14em;color:var(--muted)}
 .dltop .gsize{position:absolute;top:7px;right:8px;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(0,0,0,.4);color:var(--muted)}
@@ -233,7 +233,29 @@ input[type=range].vr{flex:1 1 auto;min-width:70px;max-width:180px;height:6px;acc
 .dltip::after{content:"";position:absolute;left:50%;top:100%;margin-left:-8px;border:8px solid transparent;border-top-color:var(--accent)}
 .dlcard:hover .dltip{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:.25s}
 .bestview{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:8px 18px;border-radius:999px;font-weight:800;font-size:16px;letter-spacing:.02em;color:var(--accent-2);background:rgba(82,214,255,.1);border:1px solid rgba(82,214,255,.3)}
-.dlnote{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;text-align:center;color:var(--muted);font-size:15px;margin-top:24px}
+.dlnote{display:flex;justify-content:center;align-items:center;gap:14px 26px;flex-wrap:wrap;text-align:center;color:var(--muted);font-size:15px;margin-top:24px}
+.ghow{position:absolute;bottom:7px;right:8px;z-index:2;font:inherit;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;cursor:pointer;
+  color:var(--accent-2);background:rgba(10,14,22,.75);border:1px solid rgba(82,214,255,.4);transition:.2s}
+.ghow:hover{background:rgba(82,214,255,.18);color:#fff}
+.howbtn{font:inherit;font-size:15px;font-weight:800;padding:8px 16px;border-radius:999px;cursor:pointer;color:var(--accent-2);background:rgba(82,214,255,.1);border:1px solid rgba(82,214,255,.3);transition:.2s}
+.howbtn:hover{background:rgba(82,214,255,.2);color:#fff}
+.hbox{width:min(900px,94vw);max-height:92vh;display:flex;flex-direction:column;overflow:hidden}
+.hhead{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 26px;border-bottom:1px solid var(--line)}
+.hhead h3{font-size:26px}
+.hhead .x{position:static;width:44px;height:44px;font-size:22px;flex:none}
+.hbody{overflow:auto;padding:20px 26px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.hbody > p,.hbody > .htip{grid-column:1/-1}
+@media (max-width:760px){.hbody{grid-template-columns:1fr}}
+.hbody > p{color:var(--muted);font-weight:500;font-size:16px}
+.hstep{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.hstep .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#120c04;background:linear-gradient(135deg,var(--accent),var(--brass2))}
+.hstep b{display:block;font-size:16.5px;margin-bottom:2px}
+.hstep span{display:block;color:var(--muted);font-weight:500;font-size:15.5px;line-height:1.5}
+.hstep code{white-space:nowrap;font-family:Consolas,monospace;font-size:14.5px;color:var(--accent-2);background:rgba(82,214,255,.08);padding:1px 6px;border-radius:6px}
+.htip{padding:12px 14px;border-radius:14px;border:1px dashed var(--accent-soft);color:var(--muted);font-weight:500;font-size:15px;line-height:1.5}
+.htip b{color:var(--text)}
+.hfoot{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap;padding:16px 26px;border-top:1px solid var(--line)}
+.hfoot .btn{min-width:170px;padding:12px 22px}
 .x{position:absolute;top:22px;right:26px;width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:26px;cursor:pointer;line-height:1}
 .x:hover{border-color:var(--accent)}
 
@@ -360,13 +382,13 @@ textarea.inp{resize:vertical;min-height:150px;line-height:1.5}
   .chat-grid{grid-template-columns:1fr}
   .sbody{grid-template-columns:1fr}
 }
-@media (max-width:1250px){.dlgrid{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:1250px){.dlgrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.dlgrid{grid-template-columns:repeat(3,1fr)}.bundle{grid-template-columns:1fr;text-align:center}.bundle .bic{margin:0 auto}.bundle .bright{justify-content:center}
   .mhead{display:none}.mrow{grid-template-columns:34px 58px 1fr 44px}.mrow [data-f="file"],.mrow [data-f="size"]{grid-column:3/5}.mrow textarea{grid-column:1/-1}.mrow .lstat{grid-column:1/-1}}
 @media (max-width:640px){
   body{font-size:17px}
   .loves,.cards4,.vgrid{grid-template-columns:1fr}
-  .dlgrid{grid-template-columns:repeat(2,1fr)}
+  .dlgrid{grid-template-columns:1fr}
   .gear .lbl{display:none}
   .vrow{grid-template-columns:30px 1fr}
   .vrow input:last-child{grid-column:2}
@@ -553,15 +575,15 @@ textarea.inp{resize:vertical;min-height:150px;line-height:1.5}
   <section class="section" id="games">
     <div class="wrap">
       <header class="sec-head"><span class="eyebrow">04 · Play &amp; Download</span><h2>HTML5 Games &amp; Rust Apps</h2>
-        <p>Everything here was built with AI. The games are single web pages: download, unzip and open them in your browser. The apps are made in Rust for Windows.</p>
+        <p>Everything here was built with AI and is fine for all ages. The HTML5 games are single web pages: download, unzip and open them in your browser. The Rust apps and games are made for Windows.</p>
         <div class="bestview">🖥️ Best Viewed at 1920 x 1080 Resolution</div></header>
       <div class="dltabs" role="tablist">
         <button class="dltab on" data-tab="games" role="tab">🎮 HTML5 Games <span class="cnt" id="cntGames">0</span></button>
-        <button class="dltab" data-tab="apps" role="tab">🦀 Rust Apps <span class="cnt" id="cntApps">0</span></button>
+        <button class="dltab" data-tab="apps" role="tab">🦀 Rust Apps &amp; Games <span class="cnt" id="cntApps">0</span></button>
       </div>
       <div class="bundle panel" id="bundle"></div>
       <div class="dlgrid" id="dlgrid"></div>
-      <div class="dlnote"><span>⬇ Download counts are counted once per person.</span><span>📦 Everything comes as a .zip file. In Windows, right-click it and choose <b>Extract All</b>.</span></div>
+      <div class="dlnote"><span>⬇ Download counts are counted once per person.</span><button class="howbtn" data-howto>🕹️ How To Use Game Launcher</button><span>📦 Everything comes as a .zip file. In Windows, right-click it and choose <b>Extract All</b>.</span></div>
     </div>
   </section>
 
@@ -611,7 +633,7 @@ textarea.inp{resize:vertical;min-height:150px;line-height:1.5}
 <footer>
   <div class="wrap">
     <p class="legacy" id="legacy"></p>
-    <p class="small">© <span id="yr"></span> <span data-plainname>Kerwin Jones</span> · Built with AI, loud music and a love of rainy days · <a id="termsLink">View terms</a></p>
+    <p class="small">© <span id="yr"></span> <span data-plainname>Kerwin Jones</span> · Built with AI, loud music and a love of rainy days · <a id="termsLink">View Terms</a> · <span id="siteVer"></span></p>
   </div>
 </footer>
 
@@ -636,6 +658,24 @@ textarea.inp{resize:vertical;min-height:150px;line-height:1.5}
         <button class="cbtn" id="vFull" title="Full screen" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 4h6v2.5H6.5V10H4zM14 4h6v6h-2.5V6.5H14zM4 14h2.5v3.5H10V20H4zM17.5 14H20v6h-6v-2.5h3.5z"/></svg></button>
       </div>
     </div>
+  </div>
+</div>
+
+<!-- How To Use Game Launcher popup -->
+<div class="modal" id="howModal">
+  <div class="hbox panel">
+    <div class="hhead"><h3>🕹️ How To Use Game Launcher</h3><button class="x" data-close title="Close">×</button></div>
+    <div class="hbody">
+      <p>Game Launcher keeps all your downloaded games and apps in one place, with thumbnails, ready to play. It comes empty, so you add the ones you want.</p>
+      <div class="hstep"><span class="n">1</span><div><b>Download And Open Game Launcher</b><span>Unzip it somewhere easy, like <code>Documents\Game Launcher</code>, then double-click it to open.</span></div></div>
+      <div class="hstep"><span class="n">2</span><div><b>Make A Games Folder</b><span>Create a folder called <code>My Games</code>, for example in your Documents folder.</span></div></div>
+      <div class="hstep"><span class="n">3</span><div><b>Add HTML5 Games</b><span>Unzip each game into its own folder inside My Games, for example <code>My Games\Nebula Strike</code>.</span></div></div>
+      <div class="hstep"><span class="n">4</span><div><b>Add Rust Apps &amp; Games</b><span>Unzip them and put their .exe files together in one folder, for example <code>My Games\Rust Apps</code>.</span></div></div>
+      <div class="hstep"><span class="n">5</span><div><b>Point The Launcher At Your Folders</b><span>In Game Launcher, add your My Games folder. It looks through every folder inside it and shows each game or app with a thumbnail.</span></div></div>
+      <div class="hstep"><span class="n">6</span><div><b>Play</b><span>Pick a game or app and play it in a window or full screen.</span></div></div>
+      <div class="htip"><b>Tip:</b> the first time you open a downloaded app, Windows may show a blue "Windows protected your PC" box. Click <b>More info</b>, then <b>Run anyway</b>.</div>
+    </div>
+    <div class="hfoot"><button class="btn ghost" data-close>Close</button><a class="btn primary" id="howDl" href="#" download>⬇ Download Game Launcher</a></div>
   </div>
 </div>
 
@@ -820,45 +860,47 @@ const CONFIG = {
      A game or app with file: "" shows as "Coming soon".
      ================================================================= */
   games: [
-    { icon: "🚀", title: "Nebula Strike", desc: "A modern Galaga-style space shooter with upgrades and ships to choose from.", file: "games/nebula-strike.zip", size: "" },
-    { icon: "🏁", title: "Red Gum Nitro", desc: "Drag racing with a garage, workshop and showroom. Tune it and send it.", file: "games/red-gum-nitro.zip", size: "" },
-    { icon: "🏰", title: "Last Bastion", desc: "Tower defence across six themes, building up to one big final battle.", file: "games/last-bastion.zip", size: "" },
-    { icon: "🎄", title: "Santa's Summer Tree Farm", desc: "Grow Christmas trees, run the shop and keep the customers happy with Summer Santa.", file: "games/santas-summer-tree-farm.zip", size: "" },
-    { icon: "🎯", title: "Brass Barrel", desc: "Shooting arcade with ten levels, prizes, a gun shop and achievements.", file: "games/brass-barrel.zip", size: "" },
-    { icon: "🚂", title: "N-Scale Empire", desc: "Build an N gauge model railway and run freight and passengers on time.", file: "games/n-scale-empire.zip", size: "" },
+    { icon: "🚀", title: "Nebula Strike", desc: "A fast space shooter. Blast waves of alien ships, grab upgrades and pick your favourite ship.", file: "games/nebula-strike.zip", size: "" },
+    { icon: "🧱", title: "Neon Rebound", desc: "Bounce the ball and smash glowing bricks across 25 levels packed with power-ups.", file: "games/neon-rebound.zip", size: "" },
     { icon: "🏎️", title: "SlotMaster Raceway", desc: "Slot car racing. Build your own track, pick from six cars and upgrade them in the garage.", file: "games/slotmaster-raceway.zip", size: "" },
-    { icon: "leaf", title: "Canopy & Co.", desc: "Run a licensed cannabis grow and dispensary. Pick your strains, look after the plants and sell.", file: "games/canopy-and-co.zip", size: "" },
+    { icon: "🏁", title: "Redline Karting", desc: "Race six go-karts on eight tracks, or build your own track from scratch.", file: "games/redline-karting.zip", size: "" },
+    { icon: "🚤", title: "Thunder Chute", desc: "Remote-control V8 sprint boats. Thread the gates and beat the clock.", file: "games/thunder-chute.zip", size: "" },
+    { icon: "🎳", title: "Strike Zone", desc: "Ten pin bowling with lane themes, custom balls, a leaderboard and achievements.", file: "games/strike-zone.zip", size: "" },
+    { icon: "⛳", title: "Eagle Ridge", desc: "Hit the driving range and work on your swing, distance and accuracy.", file: "games/eagle-ridge.zip", size: "" },
+    { icon: "🌙", title: "Tranquility Descent", desc: "Land gently on the Moon across five levels, then fly all the way home to Earth.", file: "games/tranquility-descent.zip", size: "" },
+    { icon: "🚂", title: "N-Scale Empire", desc: "Build an N gauge model railway and run freight and passengers on time.", file: "games/n-scale-empire.zip", size: "" },
     { icon: "🐶", title: "Pawfect Life", desc: "Raise your own pet dog with a backyard, kennel, training school and grooming.", file: "games/pawfect-life.zip", size: "" },
-    { icon: "⚾", title: "Moonshot Stadium", desc: "Home Run Derby baseball. Line up your swing and chase the high score.", file: "games/moonshot-stadium.zip", size: "" },
-    { icon: "⛺", title: "Stay Dry", desc: "Survive a wet camping trip. Keep the fire going and stay warm and dry.", file: "games/stay-dry.zip", size: "" },
-    { icon: "🥚", title: "Kiko's Egg Quest", desc: "Egg-throwing platformer across five worlds to rescue the princess from a haunted castle.", file: "games/kikos-egg-quest.zip", size: "" },
-    { icon: "🎰", title: "Game of Slots", desc: "Eight themed slot machines and ten levels on the way to a $50M jackpot.", file: "games/game-of-slots.zip", size: "" },
-    { icon: "🤿", title: "Dave's Deep Dive", desc: "Scuba dive for fish, shipwreck treasure and seaweed, then sell it all at the dock.", file: "games/daves-deep-dive.zip", size: "" },
-    { icon: "🚚", title: "Cartons & Co. City Movers", desc: "Draw routes across the city and get families and businesses moved on time.", file: "games/cartons-and-co-city-movers.zip", size: "" },
-    { icon: "💼", title: "Deal or No Deal", desc: "Pick your case and face off against a sleazy Banker. Deal, or no deal?", file: "games/deal-or-no-deal.zip", size: "" },
-    { icon: "🎡", title: "Wheel Of Fortune", desc: "Spin, solve and climb 25 rounds to the $1M Big Money Win.", file: "games/wheel-of-fortune.zip", size: "" },
-    { icon: "🎳", title: "Strike Zone", desc: "Ten pin bowling with themes, custom balls, a leaderboard and achievements.", file: "games/strike-zone.zip", size: "" },
-    { icon: "🃏", title: "The Pink Galah", desc: "Texas Hold'em poker against two bots, with table themes and handy hints.", file: "games/the-pink-galah.zip", size: "" },
-    { icon: "🏍️", title: "The Hill Climb Home", desc: "Ride ten hills, jump junk for cash and keep your bike in one piece.", file: "games/the-hill-climb-home.zip", size: "" },
-    { icon: "🧛", title: "Crimson Dusk", desc: "Top-down vampire hunting across ten levels with ten weapons to upgrade.", file: "games/crimson-dusk.zip", size: "" },
-    { icon: "🌴", title: "Rollin' Easy", desc: "Run a beachside joint-rolling stand with 15 strains and a queue of customers to keep happy.", file: "games/rollin-easy.zip", size: "" },
-    { icon: "🏪", title: "The Aussie Bong Company", desc: "Build and sell bongs and pipes in your very own Aussie head shop.", file: "games/the-aussie-bong-company.zip", size: "" },
-    { icon: "✨", title: "Coming Soon", desc: "Another game is on the way. Check back soon.", file: "", size: "" }
+    { icon: "🐱", title: "Purrfect Lounge", desc: "Look after kittens and cats in a cosy lounge room, with ten breeds, training and belly rubs.", file: "games/purrfect-lounge.zip", size: "" },
+    { icon: "🐠", title: "Coral Cove", desc: "Build a tropical fish tank, breed your fish and sell them to grow your collection.", file: "games/coral-cove.zip", size: "" },
+    { icon: "🎂", title: "Sweet Tiers Cake Studio", desc: "Bake, decorate and sell beautiful cakes in your very own little cake shop.", file: "games/sweet-tiers-cake-studio.zip", size: "" },
+    { icon: "🎄", title: "Santa's Summer Tree Farm", desc: "Grow Christmas trees, run the shop and keep the customers happy with Summer Santa.", file: "games/santas-summer-tree-farm.zip", size: "" },
+    { icon: "✈️", title: "Paper Wings Hangar", desc: "Fold, decorate and test fly ten paper planes, then print them out to make for real.", file: "games/paper-wings-hangar.zip", size: "" }
   ],
   apps: [
-    { icon: "🕹️", title: "Game Launcher", desc: "Your whole HTML game library in one place, with thumbnails, themes and full screen play.", file: "apps/game-launcher.zip", size: "" },
-    { icon: "🖥️", title: "HardwareScope", desc: "See what's inside your PC: CPU, graphics, RAM and drives, plus their health.", file: "apps/hardwarescope.zip", size: "" },
-    { icon: "💬", title: "FunIRC", desc: "A fun IRC chat client with six networks, your nick profile, command presets and themes.", file: "apps/funirc.zip", size: "" },
-    { icon: "🌍", title: "TraceMap", desc: "Trace a route across a world map and find where an IP address or email came from.", file: "apps/tracemap.zip", size: "" },
-    { icon: "💥", title: "Desktop Destroyer", desc: "Pick your weapons and wreck a screenshot of your own desktop. Pure stress relief.", file: "apps/desktop-destroyer.zip", size: "" },
-    { icon: "📻", title: "Retro Stereo Tuner", desc: "A retro-styled music player for your MP3 collection.", file: "apps/retro-stereo-tuner.zip", size: "" }
+    { icon: "🏙️", title: "Skyline Mayor", desc: "Build and run your own city. Lay roads, zone land and keep your residents happy.", file: "apps/skyline-mayor.zip", size: "" },
+    { icon: "💥", title: "Desktop Destroyer", desc: "Pick your tools and wreck a picture of your own desktop. Pure stress relief.", file: "apps/desktop-destroyer.zip", size: "" },
+    { icon: "🦘", title: "Roo Mob", desc: "Kangaroos and wallabies hopping across your screens while you work.", file: "apps/roo-mob.zip", size: "" },
+    { icon: "🕷️", title: "Web Walker", desc: "Realistic spiders that wander your desktop and spin webs across both monitors.", file: "apps/web-walker.zip", size: "" },
+    { icon: "🐍", title: "Fang Gully", desc: "Australian snakes living on your desktop, with nests, babies and mice to chase.", file: "apps/fang-gully.zip", size: "" },
+    { icon: "🤪", title: "FunFace AR", desc: "Funny human and animal face filters that follow your face on your webcam.", file: "apps/funface-ar.zip", size: "" },
+    { icon: "🦎", title: "Voice Chameleon", desc: "Turn your voice into all sorts of funny characters, live on your microphone.", file: "apps/voice-chameleon.zip", size: "" },
+    { icon: "🐼", title: "Panda Mandarin", desc: "Learn everyday Mandarin Chinese with spoken audio and a cute panda guide.", file: "apps/panda-mandarin.zip", size: "" },
+    { icon: "📈", title: "Paper Fortune", desc: "Trade on a pretend stock market with fake money and learn how investing works.", file: "apps/paper-fortune.zip", size: "" },
+    { icon: "📻", title: "Clock Radio", desc: "A good-looking music player for your MP3 collection.", file: "apps/clock-radio.zip", size: "" },
+    { icon: "🕹️", title: "Game Launcher", desc: "Keep all your downloaded games and apps in one place. Comes with easy setup steps.", file: "apps/game-launcher.zip", size: "" },
+    { icon: "🎥", title: "CamLog", desc: "Record a webcam video diary or your desktop with simple, easy recording tools.", file: "apps/camlog.zip", size: "" },
+    { icon: "🧩", title: "SiteLoom", desc: "Build your own website by dragging and dropping, with a live code view alongside.", file: "apps/siteloom.zip", size: "" },
+    { icon: "🖼️", title: "JonesView", desc: "A fast picture viewer with thumbnails, simple editing and a duplicate finder.", file: "apps/jonesview.zip", size: "" },
+    { icon: "📸", title: "Pin Point Capture", desc: "Grab a window, an area or your whole screen, then share it with a link.", file: "apps/pin-point-capture.zip", size: "" }
   ],
 
   /* ✏️ "Download all" zips — one big zip of all the games, one of all the apps */
   bundles: {
-    games: { file: "downloads/all-html5-games.zip", size: "100 MB" },
-    apps:  { file: "downloads/all-rust-apps.zip",   size: "200 MB" }
+    games: { file: "downloads/all-html5-games.zip", size: "" },
+    apps:  { file: "downloads/all-rust-apps.zip",   size: "" }
   },
+  listVersion: 3,          // bump this when the lists above change, so old saved lists are replaced
+  siteVersion: "2.0.0",    // shown at the bottom of the website
 
   /* Name used by the free download counter (abacus.jasoncameron.dev).
      Keep it the same forever, or the counts start again from zero. */
@@ -917,7 +959,8 @@ const store = {
 };
 
 const storedCfg = store.get(LS.cfg) || {};
-if (!storedCfg.apps) delete storedCfg.games;     // settings saved before the Rust Apps tab existed: use the new game list
+if (storedCfg.listVersion !== CONFIG.listVersion){ delete storedCfg.games; delete storedCfg.apps; delete storedCfg.bundles; delete storedCfg.listVersion; }   // saved lists are older than the ones in this file
+delete storedCfg.siteVersion;
 let S = Object.assign(JSON.parse(JSON.stringify(CONFIG)), storedCfg);
 
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove("show"),2600); }
@@ -984,6 +1027,7 @@ function render(){
   renderDownloads();
 
   $("#legacy").textContent = S.legacy || "";
+  $("#siteVer").textContent = "Version " + (CONFIG.siteVersion || "1.0.0");
   $("#gearBtn").style.display = S.showSettingsButton === false ? "none" : "";
 
   const sel = $("#ircServer");
@@ -1097,20 +1141,35 @@ function renderDownloads(){
   $$(".dltab").forEach(b => { const on = b.dataset.tab === dlTab; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
   const isApps = dlTab === "apps", list = itemsFor(dlTab), b = (S.bundles || {})[dlTab] || {};
   $("#bundle").innerHTML = `<div class="bic">📦</div>
-    <div><h3>${isApps ? "All Rust apps" : "All HTML5 games"} in one zip</h3>
-      <p>All ${list.length} ${isApps ? "apps" : "games"} in a single download${b.size ? ", about " + esc(b.size) : ""}.</p></div>
+    <div><h3>${isApps ? "All Rust Apps &amp; Games" : "All HTML5 Games"} In One Zip</h3>
+      <p>All ${list.length} ${isApps ? "apps and games" : "games"} in a single download${b.size ? ", about " + esc(b.size) : ""}.</p></div>
     <div class="bright"><div class="dlmeta">⬇ <b data-count="b-${dlTab}">…</b> downloads</div>
-      <a class="btn primary ${b.file ? "" : "off"}" data-dl="bundle" href="${esc(b.file || "#")}" download>${b.file ? "⬇ Download all" : "Coming soon"}</a></div>`;
+      <a class="btn primary ${b.file ? "" : "off"}" data-dl="bundle" href="${esc(b.file || "#")}" download>${b.file ? "⬇ Download All" : "Coming Soon"}</a></div>`;
   $("#dlgrid").innerHTML = list.map((g, i) => `<div class="dlcard panel">
       <div class="dltip" role="tooltip"><b>${esc(g.title || "")}</b>${esc(g.desc || "")}</div>
-      <div class="dltop"><span class="gnum">${String(i+1).padStart(2, "0")}</span>${g.size ? `<span class="gsize">${esc(g.size)}</span>` : ""}<span class="gic">${iconHTML(g.icon || (isApps ? "🦀" : "🎮"))}</span></div>
+      <div class="dltop"><span class="gnum">${String(i+1).padStart(2, "0")}</span>${g.size ? `<span class="gsize">${esc(g.size)}</span>` : ""}${/game launcher/i.test(g.title || "") ? `<button class="ghow" data-howto title="How To Use Game Launcher">ⓘ How To</button>` : ""}<span class="gic">${iconHTML(g.icon || (isApps ? "🦀" : "🎮"))}</span></div>
       <div class="dlbody"><h3>${esc(g.title || (isApps ? "App " : "Game ") + (i+1))}</h3>
         <div class="dlmeta">⬇ <b data-count="${i}">…</b> downloads</div>
-        <a class="dlbtn ${g.file ? "" : "off"}" data-dl="${i}" href="${esc(g.file || "#")}" download>${g.file ? "Download" : "Coming soon"}</a></div>
+        <a class="dlbtn ${g.file ? "" : "off"}" data-dl="${i}" href="${esc(g.file || "#")}" download>${g.file ? "Download" : "Coming Soon"}</a></div>
     </div>`).join("");
   loadCounts();
 }
 $$(".dltab").forEach(b => b.onclick = () => { if (dlTab !== b.dataset.tab){ dlTab = b.dataset.tab; renderDownloads(); } });
+
+/* ---------- "How To Use Game Launcher" popup ---------- */
+function openHowTo(){
+  const gl = (S.apps || []).find(a => /game launcher/i.test(a.title || ""));
+  const dl = $("#howDl");
+  if (gl && gl.file){ dl.style.display = ""; dl.href = gl.file; } else dl.style.display = "none";
+  $("#howModal").classList.add("show");
+}
+$("#games").addEventListener("click", e => { if (e.target.closest("[data-howto]")){ e.preventDefault(); e.stopPropagation(); openHowTo(); } }, true);
+$("#howDl").addEventListener("click", () => {
+  const i = (S.apps || []).findIndex(a => /game launcher/i.test(a.title || ""));
+  $("#howModal").classList.remove("show");
+  if (i >= 0 && shouldCount()){ const g = S.apps[i], key = counterNS() + "/" + counterKey(g), done = store.get(LS.dl) || [];
+    if (!done.includes(key)) fetch(`${COUNTER_API}/hit/${key}`).then(r => r.json()).then(() => { done.push(key); store.set(LS.dl, done); if (dlTab === "apps") loadCounts(); }).catch(() => {}); }
+});
 
 /* ---------- download counter ----------
    Uses the free counter at abacus.jasoncameron.dev. Each person's browser
@@ -1531,6 +1590,8 @@ ${(c.apps||[]).map(g => `    { icon: ${J(g.icon)}, title: ${J(g.title)}, desc: $
     games: { file: ${J(c.bundles?.games?.file)}, size: ${J(c.bundles?.games?.size)} },
     apps:  { file: ${J(c.bundles?.apps?.file)}, size: ${J(c.bundles?.apps?.size)} }
   },
+  listVersion: ${Number(c.listVersion) || 1},          // bump this when the lists above change, so old saved lists are replaced
+  siteVersion: ${J(c.siteVersion || "1.0.0")},    // shown at the bottom of the website
 
   /* Name used by the free download counter (abacus.jasoncameron.dev).
      Keep it the same forever, or the counts start again from zero. */
